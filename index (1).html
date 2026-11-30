@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تكنولوجيا المعلومات</title>
+
+<style>
+* {
+box-sizing: border-box;
+scroll-behavior: smooth;
+}
+
+body {
+font-family: Arial, Tahoma, sans-serif;
+background: #eef3f8;
+margin: 0;
+padding: 0;
+color: #333;
+line-height: 1.9;
+}
+
+header {
+background: linear-gradient(135deg,#102b50,#1677a5);
+color: white;
+text-align: center;
+padding: 35px 15px;
+}
+
+header h1 {
+font-size: 32px;
+}
+
+header p {
+font-size: 18px;
+}
+
+nav {
+background: #1677a5;
+padding: 14px;
+text-align: center;
+position: sticky;
+top: 0;
+z-index: 10;
+}
+
+nav a {
+color: white;
+text-decoration: none;
+margin: 8px;
+font-weight: bold;
+display: inline-block;
+}
+
+nav a:hover {
+color: #ffe66d;
+}
+
+.student {
+background: #d9edf7;
+margin: 20px;
+padding: 20px;
+border-radius: 12px;
+text-align: center;
+border: 1px solid #b5d9ed;
+}
+
+.container {
+max-width: 1000px;
+margin: auto;
+}
+
+section {
+background: white;
+margin: 20px;
+padding: 25px;
+border-radius: 12px;
+box-shadow: 0 3px 10px #ccc;
+}
+
+h2 {
+color: #1677a5;
+border-right: 5px solid #1677a5;
+padding-right: 12px;
+}
+
+h3 {
+color: #205b84;
+}
+
+.img {
+width: 90%;
+max-width: 700px;
+height: 280px;
+object-fit: cover;
+display: block;
+margin: 20px auto;
+border-radius: 12px;
+}
+
+.card {
+background: #eaf5fb;
+padding: 15px;
+margin: 12px 0;
+border-right: 4px solid #1677a5;
+border-radius: 8px;
+}
+
+table {
+width: 100%;
+border-collapse: collapse;
+margin-top: 20px;
+}
+
+th,td {
+border: 1px solid #1677a5;
+padding: 12px;
+text-align: center;
+}
+
+th {
+background: #1677a5;
+color: white;
+}
+
+button {
+background: #1677a5;
+color: white;
+border: none;
+padding: 12px 20px;
+border-radius: 8px;
+cursor: pointer;
+margin: 8px;
+font-size: 16px;
+}
+
+button:hover {
+background: #102b50;
+}
+
+footer {
+background: #102b50;
+color: white;
+text-align: center;
+padding: 25px;
+margin-top: 30px;
+}
+
+#more {
+display: none;
+background: #eaf5fb;
+padding: 15px;
+border-radius: 10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🌐 تكنولوجيا المعلومات</h1>
+<p>Information Technology</p>
+<p>دورها وأهميتها في حياتنا اليومية</p>
+
+<button onclick="welcome()">رسالة ترحيب 👋</button>
+<button onclick="changeColor()">تغيير لون الصفحة 🎨</button>
+</header>
+
+<div class="student">
+<h2>بيانات الطالب</h2>
+<p><strong>الاسم:</strong> إسلام نعمان عبدالله فرج</p>
+<p><strong>الكود الجامعي:</strong> 25003530</p>
+<p><strong>عنوان البحث:</strong> تكنولوجيا المعلومات</p>
+</div>
+
+<nav>
+<a href="#intro">المقدمة</a>
+<a href="#definition">التعريف</a>
+<a href="#components">المكونات</a>
+<a href="#importance">الأهمية</a>
+<a href="#uses">الاستخدامات</a>
+<a href="#advantages">المميزات</a>
+<a href="#disadvantages">العيوب</a>
+<a href="#conclusion">الخاتمة</a>
+</nav>
+
+<div class="container">
+
+<section id="intro">
+<h2>📘 المقدمة</h2>
+
+<img class="img"
+src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=1000"
+alt="التكنولوجيا وأجهزة الكمبيوتر">
+
+<p>
+أصبحت تكنولوجيا المعلومات من أهم المجالات في العصر الحديث، حيث تدخل في جميع جوانب الحياة اليومية، مثل التعليم والصحة والتجارة والاتصالات. وقد ساعد التطور التكنولوجي على تسهيل الوصول إلى المعلومات وتبادلها بسرعة كبيرة.
+</p>
+
+<p>
+وتعتمد المؤسسات والشركات على تكنولوجيا المعلومات في تنظيم أعمالها وإدارة البيانات وتوفير الوقت والجهد، مما يجعلها عنصرًا أساسيًا في تطور المجتمع.
+</p>
+</section>
+
+<section id="definition">
+<h2>💡 ما هي تكنولوجيا المعلومات؟</h2>
+
+<img class="img"
+src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1000"
+alt="الحاسوب وتكنولوجيا المعلومات">
+
+<p>
+تكنولوجيا المعلومات (Information Technology) هي مجموعة من الأدوات والأجهزة والبرامج والأنظمة التي تستخدم لجمع المعلومات ومعالجتها وتخزينها ونقلها واسترجاعها.
+</p>
+
+<p>
+وتشمل تكنولوجيا المعلومات أجهزة الكمبيوتر، والبرامج، وقواعد البيانات، وشبكات الإنترنت، وأنظمة الاتصال المختلفة.
+</p>
+
+<div class="card">
+تساعد تكنولوجيا المعلومات الإنسان على الوصول إلى المعلومات بسرعة، وتنظيمها، والاستفادة منها في اتخاذ القرارات.
+</div>
+</section>
+
+<section id="components">
+<h2>🖥️ مكونات تكنولوجيا المعلومات</h2>
+
+<img class="img"
+src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1000"
+alt="أجهزة الكمبيوتر وأنظمة المعلومات">
+
+<h3>1- الأجهزة Hardware</h3>
+<p>
+تشمل الأجزاء المادية التي يمكن لمسها، مثل الكمبيوتر، والشاشة، ولوحة المفاتيح، والطابعة، وأجهزة التخزين.
+</p>
+
+<h3>2- البرامج Software</h3>
+<p>
+هي البرامج والتطبيقات التي تساعد الكمبيوتر على تنفيذ الأوامر، مثل أنظمة التشغيل وبرامج الكتابة والتصميم.
+</p>
+
+<h3>3- البيانات Data</h3>
+<p>
+هي المعلومات والحقائق التي يتم جمعها وتخزينها ومعالجتها باستخدام الأجهزة والبرامج.
+</p>
+
+<h3>4- الشبكات Networks</h3>
+<p>
+تساعد الشبكات على ربط الأجهزة ببعضها وتبادل المعلومات، مثل الإنترنت والشبكات المحلية.
+</p>
+
+<h3>5- المستخدمون People</h3>
+<p>
+هم الأشخاص الذين يستخدمون التكنولوجيا ويتعاملون مع الأنظمة والأجهزة المختلفة.
+</p>
+</section>
+
+<section id="importance">
+<h2>⭐ أهمية تكنولوجيا المعلومات</h2>
+
+<img class="img"
+src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=1000"
+alt="فريق عمل يستخدم التكنولوجيا">
+
+<p>
+تلعب تكنولوجيا المعلومات دورًا مهمًا في تطوير المجتمعات والمؤسسات، وتساعد على تحسين الأداء وزيادة الإنتاجية.
+</p>
+
+<div class="card">سرعة الوصول إلى المعلومات.</div>
+<div class="card">توفير الوقت والجهد.</div>
+<div class="card">تسهيل التواصل بين الأشخاص.</div>
+<div class="card">تطوير التعليم والعمل.</div>
+<div class="card">تحسين إدارة المؤسسات.</div>
+<div class="card">المساعدة في اتخاذ القرارات.</div>
+</section>
+
+<section id="uses">
+<h2>🌍 استخدامات تكنولوجيا المعلومات</h2>
+
+<img class="img"
+src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1000"
+alt="مجالات التكنولوجيا">
+
+<h3>🎓 في التعليم</h3>
+<p>
+تساعد في التعلم الإلكتروني، وإجراء الأبحاث، والوصول إلى الدروس والمعلومات من خلال الإنترنت.
+</p>
+
+<h3>🏥 في الصحة</h3>
+<p>
+تستخدم في تسجيل بيانات المرضى، وإدارة المستشفيات، وحجز المواعيد، وتطوير الأجهزة الطبية.
+</p>
+
+<h3>🏦 في البنوك</h3>
+<p>
+تساعد على إجراء المعاملات المالية الإلكترونية، وتحويل الأموال، وإدارة الحسابات.
+</p>
+
+<h3>🏢 في الشركات</h3>
+<p>
+تستخدم في إدارة الموظفين، وتنظيم الأعمال، وتخزين البيانات، وتحسين الإنتاجية.
+</p>
+
+<h3>🛒 في التجارة</h3>
+<p>
+تساعد في التسوق الإلكتروني، وإدارة المتاجر، والتواصل مع العملاء.
+</p>
+
+<h3>📱 في التواصل</h3>
+<p>
+تتيح التواصل عبر الرسائل والمكالمات ومواقع التواصل الاجتماعي.
+</p>
+</section>
+
+<section id="advantages">
+<h2>✅ مميزات تكنولوجيا المعلومات</h2>
+
+<img class="img"
+src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1000"
+alt="التكنولوجيا الحديثة">
+
+<div class="card">
+<strong>1- سرعة الاتصال:</strong>
+تساعد على التواصل وتبادل المعلومات بسرعة.
+</div>
+
+<div class="card">
+<strong>2- توفير الوقت:</strong>
+تنجز المهام في وقت أقل.
+</div>
+
+<div class="card">
+<strong>3- سهولة التخزين:</strong>
+تتيح تخزين كميات كبيرة من البيانات.
+</div>
+
+<div class="card">
+<strong>4- تحسين العمل:</strong>
+تزيد من كفاءة المؤسسات والشركات.
+</div>
+
+<div class="card">
+<strong>5- سهولة التعلم:</strong>
+تساعد الطلاب على الوصول إلى مصادر تعليمية متنوعة.
+</div>
+</section>
+
+<section id="disadvantages">
+<h2>⚠️ عيوب تكنولوجيا المعلومات</h2>
+
+<img class="img"
+src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1000"
+alt="تحديات التكنولوجيا">
+
+<div class="card">
+الاعتماد الزائد على الأجهزة والتكنولوجيا.
+</div>
+
+<div class="card">
+احتمالية سرقة البيانات والمعلومات.
+</div>
+
+<div class="card">
+انتشار المعلومات غير الصحيحة عبر الإنترنت.
+</div>
+
+<div class="card">
+بعض المشكلات التقنية والأعطال.
+</div>
+
+<div class="card">
+قلة التواصل المباشر في بعض الحالات.
+</div>
+</section>
+
+<section>
+<h2>🔐 أمن المعلومات</h2>
+
+<img class="img"
+src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1000"
+alt="الأمن الإلكتروني">
+
+<p>
+أمن المعلومات هو حماية البيانات من الوصول غير المصرح به أو السرقة أو التعديل أو التلف. ويعد من أهم المجالات المرتبطة بتكنولوجيا المعلومات.
+</p>
+
+<h3>طرق حماية المعلومات:</h3>
+
+<div class="card">استخدام كلمات مرور قوية.</div>
+<div class="card">عدم مشاركة البيانات الشخصية مع الآخرين.</div>
+<div class="card">تحديث البرامج باستمرار.</div>
+<div class="card">استخدام برامج الحماية.</div>
+<div class="card">تجنب الروابط مجهولة المصدر.</div>
+</section>
+
+<section>
+<h2>📊 الفرق بين البيانات والمعلومات</h2>
+
+<img class="img"
+src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1000"
+alt="تحليل البيانات">
+
+<table>
+<tr>
+<th>وجه المقارنة</th>
+<th>البيانات</th>
+<th>المعلومات</th>
+</tr>
+
+<tr>
+<td>المعنى</td>
+<td>حقائق خام</td>
+<td>بيانات تمت معالجتها</td>
+</tr>
+
+<tr>
+<td>الشكل</td>
+<td>أرقام أو كلمات</td>
+<td>نتائج لها معنى</td>
+</tr>
+
+<tr>
+<td>مثال</td>
+<td>80، 90، 70</td>
+<td>متوسط درجات الطلاب</td>
+</tr>
+</table>
+</section>
+
+<section>
+<h2>🚀 مستقبل تكنولوجيا المعلومات</h2>
+
+<img class="img"
+src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1000"
+alt="مستقبل التكنولوجيا">
+
+<p>
+يتطور مجال تكنولوجيا المعلومات باستمرار، ومن المتوقع أن يزداد الاعتماد على الذكاء الاصطناعي والحوسبة السحابية والروبوتات وإنترنت الأشياء، مما يساعد على تطوير الخدمات وتحسين جودة الحياة.
+</p>
+
+<button onclick="showMore()">اكتشف المزيد 🔍</button>
+
+<div id="more">
+<p>
+تساهم التقنيات الحديثة في بناء مدن ذكية، وتطوير أنظمة التعليم والصحة، وتحسين وسائل الاتصال، كما تفتح فرصًا جديدة للعمل في مجالات البرمجة وتحليل البيانات والأمن السيبراني.
+</p>
+</div>
+</section>
+
+<section id="conclusion">
+<h2>🏆 الخاتمة</h2>
+
+<img class="img"
+src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1000"
+alt="التعلم والتكنولوجيا">
+
+<p>
+في النهاية، تعد تكنولوجيا المعلومات من أهم عناصر التطور في العصر الحديث، لما لها من دور كبير في تسهيل حياة الإنسان وتطوير المؤسسات. فهي تساعد على جمع المعلومات ومعالجتها وتخزينها ونقلها بسرعة وكفاءة.
+</p>
+
+<p>
+ولذلك يجب علينا الاستفادة من تكنولوجيا المعلومات بشكل صحيح وآمن، ومواكبة التطورات المستمرة في هذا المجال.
+</p>
+</section>
+
+<section>
+<h2>📚 المراجع</h2>
+
+<div class="card">
+1- مقدمة في تكنولوجيا المعلومات.
+</div>
+
+<div class="card">
+2- مصادر تعليمية عن أجهزة الكمبيوتر والشبكات.
+</div>
+
+<div class="card">
+3- مواقع تعليمية متخصصة في التكنولوجيا.
+</div>
+
+<div class="card">
+4- Information Technology – Computer Hardware, Software and Networks.
+</div>
+</section>
+
+</div>
+
+<footer>
+<p>إعداد الطالب: إسلام نعمان عبدالله فرج</p>
+<p>الكود الجامعي: 25003530</p>
+<p>بحث تكنولوجيا المعلومات © 2026</p>
+</footer>
+
+<script>
+
+function welcome(){
+alert("أهلاً بكم في بحث تكنولوجيا المعلومات 🌐");
+}
+
+function changeColor(){
+if(document.body.style.backgroundColor=="rgb(25, 35, 55)"){
+document.body.style.backgroundColor="#eef3f8";
+}else{
+document.body.style.backgroundColor="#192337";
+}
+}
+
+function showMore(){
+let box=document.getElementById("more");
+
+if(box.style.display=="block"){
+box.style.display="none";
+}else{
+box.style.display="block";
+}
+}
+
+</script>
+
+</body>
+</html>
